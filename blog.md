@@ -1,6 +1,6 @@
 ---
 layout: post
-title: blog
+title: sskiles - blog
 ---
 <div style="text-align:left">
     {% include post_list.html %}

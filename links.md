@@ -1,6 +1,6 @@
 ---
 layout: post
-title: links
+title: sskiles - links
 ---
 
 A collection of links to websites I often forget to check regularly. 
@@ -30,9 +30,6 @@ and achieve their personal objectives.
 <a href="https://www.janes.com/osint-insights/defence-news">Janes Defence News</a> - 
 International defence and security news and analysis that provide impartial 
 and independent insight into the latest developments.
-
-<a href="https://polymarket.com/">Polymarket</a> - A decentralized prediction 
-market that allows you to speculate on the outcome of real world events.
 
 <a href="https://www.technologyreview.com/">MIT Technology Review</a> - 
 News and commentary on emerging technologies and their societal, commercial, 

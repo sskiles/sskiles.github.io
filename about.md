@@ -1,6 +1,6 @@
 ---
 layout: post
-title: about
+title: sskiles - about
 tags: [Shane Skiles, Github]
 ---
 
