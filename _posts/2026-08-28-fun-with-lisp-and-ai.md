@@ -107,7 +107,7 @@ I think I'll eventually get there.
 For now, it's a fun little project. Very zen-like.
 Meta in the self-referential, higher-order abstraction kind of way.
 
-Until it makes a typo and lobotomizes itself.
+...Until it makes a typo and lobotomizes itself.
 Then you can drop into the REPL and talk Lisp with the AI and feel like an astronaut.
 
 -Shane
