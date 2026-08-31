@@ -36,7 +36,8 @@ public readonly record struct Result<TValue, TError>
     
     public TResult Match<TResult>(Func<TValue, TResult> onSuccess, Func<TError, TResult> onFailure)
         => IsSuccess ? onSuccess(Value!) : onFailure(Error!);
-}```
+}
+```
 
 This is different from many examples online, because 
 
