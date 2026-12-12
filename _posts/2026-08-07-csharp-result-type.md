@@ -2,7 +2,7 @@
 layout: post
 author: Shane Skiles
 title: "C# Result Type"
-tags: [ai, llm, fine-tuning, context window, qlora]
+tags: [c#, functional programming, error handling, fine-tuning, flow control]
 ---
 
 I always find myself writing a `Result` type in C# when I don't want to throw exceptions or handle errors explicitly. 
